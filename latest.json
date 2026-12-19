@@ -1,0 +1,11 @@
+{
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSmVZNUYrc3hOTy9QZ0hJYUhNVWgwallWUUpNL0V1NFF5VktpZjVEMTBSd3pMOHY5SGNYRXZrZldRdWo2UUhHVWlyRDhWOXpUd1UzOUJYVWRHVUd1dmMxb0NhQ1lMNGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjgyMDkwCWZpbGU6TTRya1RSLUF1dG9SZWNfMS42LjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi41CkUrUXVqb3BpeDhLMXNhamk0NUgyTEs2YUo5SlgxQUVlOGFtOXhwc1Z1aXJyVXhUVmtEdzJhNDlvU0JIbmZmQVBkR1IwTS82TE9MSmUyeUEzajFmT0NRPT0K",
+                                             "url":  "https://github.com/Marktranviet/M4rkTR-AutoRec/releases/download/v1.6.5/M4rkTR-AutoRec-v1.6.5-Setup.exe"
+                                         }
+                  },
+    "pub_date":  "2026-12-19T12:08:11Z",
+    "version":  "1.6.5",
+    "notes":  "M4rkTR-AutoRec v1.6.5 - Gaming Performance Update\n- Improved recording performance while gaming.\n- Smoother replay capture with better frame consistency.\n- Reduced recording-related stuttering and interruptions.\n- Improved recording stability and responsiveness during gameplay.\n- General performance and reliability improvements.\nAll existing recording features and user settings remain unchanged.\n"
+}

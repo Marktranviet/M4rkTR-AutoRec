@@ -1,0 +1,7 @@
+M4rkTR-AutoRec v1.6.5 - Gaming Performance Update
+- Improved recording performance while gaming.
+- Smoother replay capture with better frame consistency.
+- Reduced recording-related stuttering and interruptions.
+- Improved recording stability and responsiveness during gameplay.
+- General performance and reliability improvements.
+All existing recording features and user settings remain unchanged.

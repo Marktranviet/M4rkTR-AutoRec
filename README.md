@@ -1,4 +1,4 @@
-# M4rkTR-AutoRec
+# M4rkTR-AutoRec v1.6.5
 
 **Smart Recording. Instant Replay.**
 
@@ -19,6 +19,14 @@ Built with **Rust and Tauri**, with a focus on performance, stability, and a lig
 - Automatic recording when the application starts.
 - Vietnamese and English language support.
 - Automatic software update notifications.
+
+## What's New in v1.6.5
+
+- Improved recording performance while gaming.
+- Smoother replay capture with better frame consistency.
+- Reduced recording-related stuttering and interruptions.
+- Improved recording stability and responsiveness during gameplay.
+- General performance and reliability improvements.
 
 All existing recording features and user settings remain unchanged.
 
